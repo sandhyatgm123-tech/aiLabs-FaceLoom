@@ -1,0 +1,32 @@
+[project]
+name = "face-search-app"
+version = "0.1.0"
+description = "Interactive face search and refinement app using LFW dataset, NiceGUI, and multimodal embeddings"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = ["face", "vision-language", "CLIP", "NiceGUI", "LFW", "Qdrant"]
+
+authors = [
+    {name = "Your Name", email = "you@example.com"}
+]
+
+dependencies = [
+    "pywebview",
+    "torch>=2.2.0",
+    "transformers>=4.37.0",
+    "pillow>=10.0.0",
+    "nicegui>=1.18.0",
+    "open-clip-torch>=2.1.0",
+    # Vector database
+    "qdrant-client==1.7.3",
+    "toml>=0.10.2",
+]
+
+[project.optional-dependencies]
+dev = [
+    "black",
+    "isort",
+    "pytest"
+]
+

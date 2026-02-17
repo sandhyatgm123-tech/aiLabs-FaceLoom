@@ -1,0 +1,14 @@
+[qdrant]
+host = "localhost"
+port = 6333
+collection = "lfw_faces"
+
+[models]
+clip_model = "ViT-B-32"
+clip_pretrained = "openai"
+
+[data]
+image_dir = "data/lfw_images"
+
+[search]
+top_k = 1
